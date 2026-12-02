@@ -1,3 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://bsupply.jp/news/2026-11-30-brooklyn</loc>
+    <news:news>
+      <news:publication><news:name>B supply</news:name><news:language>ja</news:language></news:publication>
+      <news:publication_date>2026-11-30T10:00:00+09:00</news:publication_date>
+      <news:title>株式会社ブルックリンの全株式取得（完全子会社化）のお知らせ</news:title>
+    </news:news>
+  </url>
 </urlset>
